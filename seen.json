@@ -18,6 +18,12 @@
       "title": "[Buildkite][Client] Run vLLM cache-hit E2E with lmcache-client",
       "url": "https://github.com/LMCache/LMCache/issues/6380"
     },
+    "LMCache/LMCache#6494": {
+      "first_seen_at": "2026-11-10T04:05:23.742670+00:00",
+      "repo": "LMCache/LMCache",
+      "title": "[CI/CD] remove Python 3.10 from the GitHub Actions unit tests",
+      "url": "https://github.com/LMCache/LMCache/issues/6494"
+    },
     "apache/airflow#70371": {
       "first_seen_at": "2026-07-24T10:27:28.483103+00:00",
       "repo": "apache/airflow",
@@ -127,5 +133,5 @@
       "url": "https://github.com/vllm-project/aibrix/issues/3109"
     }
   },
-  "updated_at": "2026-11-06T06:36:14.022684+00:00"
+  "updated_at": "2026-11-10T04:05:23.742684+00:00"
 }
