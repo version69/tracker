@@ -131,7 +131,13 @@
       "repo": "vllm-project/aibrix",
       "title": "[Feature][ModelClaim] Lower Retry-After for a sleeping model from 10 s to 3 s; a wake takes 2.5\u20133.1 s",
       "url": "https://github.com/vllm-project/aibrix/issues/3109"
+    },
+    "vllm-project/aibrix#3476": {
+      "first_seen_at": "2026-11-15T15:38:17.470974+00:00",
+      "repo": "vllm-project/aibrix",
+      "title": "flaky test: TestModelAdapterConcurrentAdaptersShareBaseModelPods returns HTTP 500",
+      "url": "https://github.com/vllm-project/aibrix/issues/3476"
     }
   },
-  "updated_at": "2026-11-10T04:05:23.742684+00:00"
+  "updated_at": "2026-11-15T15:38:17.470998+00:00"
 }
