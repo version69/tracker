@@ -24,6 +24,12 @@
       "title": "[CI/CD] remove Python 3.10 from the GitHub Actions unit tests",
       "url": "https://github.com/LMCache/LMCache/issues/6494"
     },
+    "LMCache/LMCache#6980": {
+      "first_seen_at": "2026-11-26T13:51:18.009198+00:00",
+      "repo": "LMCache/LMCache",
+      "title": "[good-first-issue] Fix EventBus teardown in observability tests",
+      "url": "https://github.com/LMCache/LMCache/issues/6980"
+    },
     "apache/airflow#70371": {
       "first_seen_at": "2026-07-24T10:27:28.483103+00:00",
       "repo": "apache/airflow",
@@ -139,5 +145,5 @@
       "url": "https://github.com/vllm-project/aibrix/issues/3476"
     }
   },
-  "updated_at": "2026-11-15T15:38:17.470998+00:00"
+  "updated_at": "2026-11-26T13:51:18.009218+00:00"
 }
