@@ -143,7 +143,13 @@
       "repo": "vllm-project/aibrix",
       "title": "flaky test: TestModelAdapterConcurrentAdaptersShareBaseModelPods returns HTTP 500",
       "url": "https://github.com/vllm-project/aibrix/issues/3476"
+    },
+    "vllm-project/aibrix#3696": {
+      "first_seen_at": "2026-12-01T06:48:55.446343+00:00",
+      "repo": "vllm-project/aibrix",
+      "title": "[Feature] PD router: KV-aware decode pod affinity for multi-turn sessions",
+      "url": "https://github.com/vllm-project/aibrix/issues/3696"
     }
   },
-  "updated_at": "2026-11-26T13:51:18.009218+00:00"
+  "updated_at": "2026-12-01T06:48:55.446363+00:00"
 }
