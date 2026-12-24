@@ -155,7 +155,13 @@
       "repo": "vllm-project/aibrix",
       "title": "[Bug] PodAutoscaler ignores the configured metrics path for Pod sources",
       "url": "https://github.com/vllm-project/aibrix/issues/3809"
+    },
+    "vllm-project/aibrix#4000": {
+      "first_seen_at": "2026-12-24T06:11:06.583914+00:00",
+      "repo": "vllm-project/aibrix",
+      "title": "[Community] AIBrix Wrapped 2026 \ud83e\uddf1 Thank you to all our contributors!",
+      "url": "https://github.com/vllm-project/aibrix/issues/4000"
     }
   },
-  "updated_at": "2026-12-09T17:53:16.981632+00:00"
+  "updated_at": "2026-12-24T06:11:06.583930+00:00"
 }
