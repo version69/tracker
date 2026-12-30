@@ -120,6 +120,12 @@
       "title": "Add functions `decodeQuotedPrintable`, `encodeQuotedPrintable`",
       "url": "https://github.com/ClickHouse/ClickHouse/issues/125272"
     },
+    "lance-format/lance#14530": {
+      "first_seen_at": "2026-12-30T20:46:01.453405+00:00",
+      "repo": "lance-format/lance",
+      "title": "perf: add an FMLAL (FEAT_FHM) tier for f16 dot on aarch64",
+      "url": "https://github.com/lance-format/lance/issues/14530"
+    },
     "lance-format/lance#8244": {
       "first_seen_at": "2026-08-04T21:34:03.204170+00:00",
       "repo": "lance-format/lance",
@@ -163,5 +169,5 @@
       "url": "https://github.com/vllm-project/aibrix/issues/4000"
     }
   },
-  "updated_at": "2026-12-24T06:11:06.583930+00:00"
+  "updated_at": "2026-12-30T20:46:01.453426+00:00"
 }
